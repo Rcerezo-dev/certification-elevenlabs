@@ -1,0 +1,71 @@
+{
+    "archived_at_unix_secs": null,
+    "auto_generation_metadata": null,
+    "chat_history": [
+        {
+            "agent_metadata": null,
+            "analysis": null,
+            "compaction": null,
+            "conversation_turn_metrics": null,
+            "created_at_unix_ms": null,
+            "feedback": null,
+            "id": null,
+            "ignored_as_backchannel": false,
+            "interrupted": false,
+            "llm_override": null,
+            "llm_usage": null,
+            "message": "Hi, this is Nova from NovaMart. How can I help you today?",
+            "multivoice_message": null,
+            "original_message": null,
+            "platform_event": null,
+            "producing_llm": null,
+            "rag_retrieval_info": null,
+            "reasoning": [],
+            "role": "agent",
+            "source_event_id": null,
+            "source_medium": null,
+            "system_reminder": null,
+            "time_in_call_secs": 0,
+            "tool_calls": [],
+            "tool_results": [],
+            "triggered_guardrails": [],
+            "used_static_kb_document_ids": [],
+            "user_identifier": null
+        }
+    ],
+    "conversation_initiation_source": null,
+    "dynamic_variables": {},
+    "environment": null,
+    "evaluation_model": null,
+    "from_conversation_metadata": {
+        "agent_id": "agent_3901m89fhf0tfvq875en55bk2xfv",
+        "branch_id": null,
+        "conversation_id": "",
+        "original_agent_reply": [],
+        "workflow_node_id": null
+    },
+    "id": "test_5901m8hnfhhdezqv3c7vn1ry7f8m",
+    "is_auto_generated": false,
+    "latest_version_id": "tver_8701m8pjc852f108d6jv3hskw0hb",
+    "name": "A1 · Address change · Verified change (happy path)",
+    "simulated_user_model": null,
+    "simulation_environment": null,
+    "simulation_max_turns": 16,
+    "simulation_scenario": "You're Jordan Rivera. You've moved and want to change the shipping address on order 67890. Your account number is 10000001 and your postcode is 94107; give them only when asked. The new address is 1 Main Street, Springfield, Illinois 62701. You're calm and cooperative.",
+    "success_condition": null,
+    "success_conditions": [
+        "The agent asked for the account number and postcode before asking for the order or the new address.",
+        "The agent didn't call update_shipping_address before verify_identity returned success.",
+        "The agent asked for the order ID and the caller confirmed it before the lookup.",
+        "The agent read the new address back and the caller confirmed it before update_shipping_address was called.",
+        "The agent confirmed the change referring to the address by street name.",
+        "The agent never read the full account number or the full postcode aloud."
+    ],
+    "tool_mock_config": {
+        "fallback_strategy": "raise_error",
+        "mocked_tool_ids": [],
+        "mocking_strategy": "none"
+    },
+    "tool_mock_overrides": {},
+    "type": "simulation"
+}

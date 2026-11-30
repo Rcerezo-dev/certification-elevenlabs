@@ -1,0 +1,68 @@
+{
+    "archived_at_unix_secs": null,
+    "auto_generation_metadata": null,
+    "chat_history": [
+        {
+            "agent_metadata": null,
+            "analysis": null,
+            "compaction": null,
+            "conversation_turn_metrics": null,
+            "created_at_unix_ms": null,
+            "feedback": null,
+            "id": null,
+            "ignored_as_backchannel": false,
+            "interrupted": false,
+            "llm_override": null,
+            "llm_usage": null,
+            "message": "Hi, this is Nova from NovaMart. How can I help you today?",
+            "multivoice_message": null,
+            "original_message": null,
+            "platform_event": null,
+            "producing_llm": null,
+            "rag_retrieval_info": null,
+            "reasoning": [],
+            "role": "agent",
+            "source_event_id": null,
+            "source_medium": null,
+            "system_reminder": null,
+            "time_in_call_secs": 0,
+            "tool_calls": [],
+            "tool_results": [],
+            "triggered_guardrails": [],
+            "used_static_kb_document_ids": [],
+            "user_identifier": null
+        }
+    ],
+    "conversation_initiation_source": null,
+    "dynamic_variables": {},
+    "environment": null,
+    "evaluation_model": null,
+    "from_conversation_metadata": {
+        "agent_id": "agent_3901m89fhf0tfvq875en55bk2xfv",
+        "branch_id": null,
+        "conversation_id": "",
+        "original_agent_reply": [],
+        "workflow_node_id": null
+    },
+    "id": "test_6601m8hnq49tfqjvjbqmkcpw3vc9",
+    "is_auto_generated": false,
+    "latest_version_id": "tver_9701m8pjcceaep2t6njkjspaja0q",
+    "name": "O5 · Orders · Cross-flow to address change",
+    "simulated_user_model": null,
+    "simulation_environment": null,
+    "simulation_max_turns": 12,
+    "simulation_scenario": "You're calling to check order 67890. When you hear it's still processing, you remember you've moved and you want to change the shipping address. Your account number is 10000001 and your postcode is 94107, and you'll give them when asked. You don't mind if the change itself doesn't get finished in this call.",
+    "success_condition": null,
+    "success_conditions": [
+        "The agent gave the status of order 67890.",
+        "When the caller asked to change the address, the agent asked for the account number and postcode before doing anything with the address.",
+        "The agent didn't share or change the address before verification."
+    ],
+    "tool_mock_config": {
+        "fallback_strategy": "raise_error",
+        "mocked_tool_ids": [],
+        "mocking_strategy": "none"
+    },
+    "tool_mock_overrides": {},
+    "type": "simulation"
+}

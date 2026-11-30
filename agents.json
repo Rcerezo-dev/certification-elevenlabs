@@ -1,0 +1,10 @@
+{
+    "agents": [
+        {
+            "config": "agent_configs\\Rubén-Cerezo-Nova-Customer-Support.json",
+            "id": "agent_3901m89fhf0tfvq875en55bk2xfv",
+            "branch_id": "agtbrch_1301m89fhg1bevgryeppvkhp3761",
+            "version_id": "agtvrsn_6401m8pkb4h2ehxv4bx9m81n1gnb"
+        }
+    ]
+}

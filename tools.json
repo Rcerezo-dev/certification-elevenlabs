@@ -1,0 +1,19 @@
+{
+    "tools": [
+        {
+            "type": "webhook",
+            "config": "tool_configs\\lookup_order.json",
+            "id": "tool_3401m89hsdqwexj9ggr65dek22f4"
+        },
+        {
+            "type": "webhook",
+            "config": "tool_configs\\update_shipping_address.json",
+            "id": "tool_5001m89jnvm9f29s2bvcg1tzy2n1"
+        },
+        {
+            "type": "webhook",
+            "config": "tool_configs\\verify_identity.json",
+            "id": "tool_7801m89j3d31es38br82dcr76dv8"
+        }
+    ]
+}

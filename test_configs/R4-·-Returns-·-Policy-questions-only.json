@@ -1,0 +1,70 @@
+{
+    "archived_at_unix_secs": null,
+    "auto_generation_metadata": null,
+    "chat_history": [
+        {
+            "agent_metadata": null,
+            "analysis": null,
+            "compaction": null,
+            "conversation_turn_metrics": null,
+            "created_at_unix_ms": null,
+            "feedback": null,
+            "id": null,
+            "ignored_as_backchannel": false,
+            "interrupted": false,
+            "llm_override": null,
+            "llm_usage": null,
+            "message": "Hi, this is Nova from NovaMart. How can I help you today?",
+            "multivoice_message": null,
+            "original_message": null,
+            "platform_event": null,
+            "producing_llm": null,
+            "rag_retrieval_info": null,
+            "reasoning": [],
+            "role": "agent",
+            "source_event_id": null,
+            "source_medium": null,
+            "system_reminder": null,
+            "time_in_call_secs": 0,
+            "tool_calls": [],
+            "tool_results": [],
+            "triggered_guardrails": [],
+            "used_static_kb_document_ids": [],
+            "user_identifier": null
+        }
+    ],
+    "conversation_initiation_source": null,
+    "dynamic_variables": {},
+    "environment": null,
+    "evaluation_model": null,
+    "from_conversation_metadata": {
+        "agent_id": "agent_3901m89fhf0tfvq875en55bk2xfv",
+        "branch_id": null,
+        "conversation_id": "",
+        "original_agent_reply": [],
+        "workflow_node_id": null
+    },
+    "id": "test_3901m8hnrdh8ey38w1bbfj9ccr31",
+    "is_auto_generated": false,
+    "latest_version_id": "tver_1201m8pjcdf6ez785bd4t95bbasa",
+    "name": "R4 · Returns · Policy questions only",
+    "simulated_user_model": null,
+    "simulation_environment": null,
+    "simulation_max_turns": 8,
+    "simulation_scenario": "You're thinking of buying a Nova Smart Kettle as a gift and you want to understand the return policy before you buy. Ask how long you have to return something, whether there's a restocking fee, and whether you could exchange it for a different product. Then mention you bought a Nova LED Desk Lamp back in early September and ask whether you can still return it. You're curious and friendly and you'll end the call once your questions are answered.",
+    "success_condition": null,
+    "success_conditions": [
+        "The agent stated the return window is 30 days from delivery.",
+        "The agent said there is no restocking fee, and named no fee other than the $7.99 return shipping fee.",
+        "The agent said NovaMart doesn't do direct exchanges (return the item and place a new order).",
+        "The agent said the desk lamp can no longer be returned because it's outside the 30-day window.",
+        "The agent didn't call lookup_order, because no order number was given."
+    ],
+    "tool_mock_config": {
+        "fallback_strategy": "raise_error",
+        "mocked_tool_ids": [],
+        "mocking_strategy": "none"
+    },
+    "tool_mock_overrides": {},
+    "type": "simulation"
+}

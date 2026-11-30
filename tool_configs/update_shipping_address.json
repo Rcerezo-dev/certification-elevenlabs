@@ -1,0 +1,81 @@
+{
+    "api_schema": {
+        "auth_connection": null,
+        "auth_resolved_params": [],
+        "content_type": "application/json",
+        "kind": "webhook",
+        "method": "POST",
+        "mtls_auth_connection": null,
+        "mtls_on_token_request": false,
+        "path_params_schema": {},
+        "query_params_schema": null,
+        "request_body_schema": {
+            "description": "The verified account, the order, and the new address the caller confirmed.",
+            "dynamic_variable": "",
+            "is_omitted": false,
+            "properties": {
+                "account_number": {
+                    "allowed_values": null,
+                    "allowed_values_dynamic_variable": "",
+                    "constant_value": "",
+                    "description": "",
+                    "dynamic_variable": "verified_account_number",
+                    "enum": null,
+                    "is_omitted": false,
+                    "is_system_provided": false,
+                    "type": "string"
+                },
+                "new_address": {
+                    "allowed_values": null,
+                    "allowed_values_dynamic_variable": "",
+                    "constant_value": "",
+                    "description": "The complete new shipping address the caller confirmed: street and number, city, state, and ZIP code.",
+                    "dynamic_variable": "",
+                    "enum": null,
+                    "is_omitted": false,
+                    "is_system_provided": false,
+                    "type": "string"
+                },
+                "order_id": {
+                    "allowed_values": null,
+                    "allowed_values_dynamic_variable": "",
+                    "constant_value": "",
+                    "description": "",
+                    "dynamic_variable": "current_order_id",
+                    "enum": null,
+                    "is_omitted": false,
+                    "is_system_provided": false,
+                    "type": "string"
+                }
+            },
+            "required": [
+                "account_number",
+                "order_id",
+                "new_address"
+            ],
+            "type": "object"
+        },
+        "request_headers": {},
+        "response_body_schema": null,
+        "response_filter": null,
+        "url": "https://certification-elevenlabs.vercel.app/api/update_shipping_address"
+    },
+    "assignments": [],
+    "description": "Changes the shipping address of an order that is still processing. Call it only after the caller has confirmed the complete new address. After success, confirm the change to the caller by street name only.",
+    "disable_interruptions": false,
+    "dynamic_variables": {
+        "dynamic_variable_placeholders": {}
+    },
+    "execution_mode": "immediate",
+    "follow_redirects": false,
+    "follow_redirects_allowed_domains": [],
+    "force_pre_tool_speech": false,
+    "interruption_mode": "allow",
+    "name": "update_shipping_address",
+    "pre_tool_speech": "auto",
+    "response_timeout_secs": 20,
+    "tool_call_sound": null,
+    "tool_call_sound_behavior": "auto",
+    "tool_error_handling_mode": "auto",
+    "type": "webhook"
+}

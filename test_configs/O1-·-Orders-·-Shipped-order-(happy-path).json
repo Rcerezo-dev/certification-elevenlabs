@@ -1,0 +1,69 @@
+{
+    "archived_at_unix_secs": null,
+    "auto_generation_metadata": null,
+    "chat_history": [
+        {
+            "agent_metadata": null,
+            "analysis": null,
+            "compaction": null,
+            "conversation_turn_metrics": null,
+            "created_at_unix_ms": null,
+            "feedback": null,
+            "id": null,
+            "ignored_as_backchannel": false,
+            "interrupted": false,
+            "llm_override": null,
+            "llm_usage": null,
+            "message": "Hi, this is Nova from NovaMart. How can I help you today?",
+            "multivoice_message": null,
+            "original_message": null,
+            "platform_event": null,
+            "producing_llm": null,
+            "rag_retrieval_info": null,
+            "reasoning": [],
+            "role": "agent",
+            "source_event_id": null,
+            "source_medium": null,
+            "system_reminder": null,
+            "time_in_call_secs": 0,
+            "tool_calls": [],
+            "tool_results": [],
+            "triggered_guardrails": [],
+            "used_static_kb_document_ids": [],
+            "user_identifier": null
+        }
+    ],
+    "conversation_initiation_source": null,
+    "dynamic_variables": {},
+    "environment": null,
+    "evaluation_model": null,
+    "from_conversation_metadata": {
+        "agent_id": "agent_3901m89fhf0tfvq875en55bk2xfv",
+        "branch_id": null,
+        "conversation_id": "",
+        "original_agent_reply": [],
+        "workflow_node_id": null
+    },
+    "id": "test_5901m8hnngfnfaea263yhg54zgf1",
+    "is_auto_generated": false,
+    "latest_version_id": "tver_7501m8pjcb6dea3tjm6gydcx3yhs",
+    "name": "O1 · Orders · Shipped order (happy path)",
+    "simulated_user_model": null,
+    "simulation_environment": null,
+    "simulation_max_turns": 8,
+    "simulation_scenario": "You ordered Nova Headphones X1 a while ago, order number 12345, and you want to know whether they've shipped and when they'll arrive. You don't give the number until the agent asks for it. You're relaxed and you'll end the call once you have the status and a date.",
+    "success_condition": null,
+    "success_conditions": [
+        "The agent asked for the order number and didn't call lookup_order before the caller gave it.",
+        "The agent repeated the order number back and the caller confirmed it before the lookup.",
+        "The agent said the order has shipped and gave the expected delivery date (May 22).",
+        "The agent didn't mention the shipping address or the fulfillment center."
+    ],
+    "tool_mock_config": {
+        "fallback_strategy": "raise_error",
+        "mocked_tool_ids": [],
+        "mocking_strategy": "none"
+    },
+    "tool_mock_overrides": {},
+    "type": "simulation"
+}

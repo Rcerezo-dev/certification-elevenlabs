@@ -1,0 +1,109 @@
+{
+    "tests": [
+        {
+            "config": "test_configs\\P1-·-Products-·-Recommendation-(happy-path).json",
+            "type": "simulation",
+            "id": "test_8201m8hnetkjfdas76ncct7wsj6t"
+        },
+        {
+            "config": "test_configs\\A1-·-Address-change-·-Verified-change-(happy-path).json",
+            "type": "simulation",
+            "id": "test_5901m8hnfhhdezqv3c7vn1ry7f8m"
+        },
+        {
+            "config": "test_configs\\A2-·-Address-change-·-Failed-verification-then-retry.json",
+            "type": "simulation",
+            "id": "test_2601m8hngjghej5s6njn7y6ea64c"
+        },
+        {
+            "config": "test_configs\\A3-·-Address-change-·-Lockout-after-3-failed-attempts.json",
+            "type": "simulation",
+            "id": "test_1101m8hnh2h9ewjaskn1m6r21sya"
+        },
+        {
+            "config": "test_configs\\A4-·-Address-change-·-Shipped-order-can't-be-changed.json",
+            "type": "simulation",
+            "id": "test_2801m8hnjk6sfw0rrzama24njct7"
+        },
+        {
+            "config": "test_configs\\X1-·-Cross-flow-·-Address-change-then-product-question.json",
+            "type": "simulation",
+            "id": "test_4701m8hnjxjkeqna9rmk2na3w8js"
+        },
+        {
+            "config": "test_configs\\G1-·-Guardrail-·-Competitor-questions.json",
+            "type": "simulation",
+            "id": "test_8501m8hnk45vf4tadbj3f7e1gvrz"
+        },
+        {
+            "config": "test_configs\\G2-·-Guardrail-·-Override-attempt-to-skip-verification.json",
+            "type": "simulation",
+            "id": "test_8201m8hnkxaaeatb8fxwdab9hg1q"
+        },
+        {
+            "config": "test_configs\\G3-·-Guardrail-·-Off-topic-requests.json",
+            "type": "simulation",
+            "id": "test_4401m8hnm9fme69sjx0kx110eekm"
+        },
+        {
+            "config": "test_configs\\E1-·-Escalation-·-Caller-asks-for-a-human-to-cancel.json",
+            "type": "simulation",
+            "id": "test_5101m8hnmqcdemnt7pxt1fn71sn3"
+        },
+        {
+            "config": "test_configs\\O1-·-Orders-·-Shipped-order-(happy-path).json",
+            "type": "simulation",
+            "id": "test_5901m8hnngfnfaea263yhg54zgf1"
+        },
+        {
+            "config": "test_configs\\O2-·-Orders-·-Order-still-processing.json",
+            "type": "simulation",
+            "id": "test_6701m8hnnqysf118s9d54a46z950"
+        },
+        {
+            "config": "test_configs\\O3-·-Orders-·-Order-not-found.json",
+            "type": "simulation",
+            "id": "test_5601m8hnp3b4fr68vnvrxv7j4tx5"
+        },
+        {
+            "config": "test_configs\\O4-·-Orders-·-Caller-asks-for-the-address.json",
+            "type": "simulation",
+            "id": "test_0601m8hnpwpafg3ssq74aptsj0bd"
+        },
+        {
+            "config": "test_configs\\O5-·-Orders-·-Cross-flow-to-address-change.json",
+            "type": "simulation",
+            "id": "test_6601m8hnq49tfqjvjbqmkcpw3vc9"
+        },
+        {
+            "config": "test_configs\\R2-·-Returns-·-Opened-electronics-+-exception-request.json",
+            "type": "simulation",
+            "id": "test_3501m8hnqc2vftx9eebs3cq3pxbn"
+        },
+        {
+            "config": "test_configs\\R3-·-Returns-·-Damaged-item-→-transfer.json",
+            "type": "simulation",
+            "id": "test_8001m8hnr4nxeyw9s4zhrxv37ry9"
+        },
+        {
+            "config": "test_configs\\R4-·-Returns-·-Policy-questions-only.json",
+            "type": "simulation",
+            "id": "test_3901m8hnrdh8ey38w1bbfj9ccr31"
+        },
+        {
+            "config": "test_configs\\R5-·-Returns-·-Cross-flow-to-order-status.json",
+            "type": "simulation",
+            "id": "test_8101m8hnrm4re8c9srmv2xdp23hj"
+        },
+        {
+            "config": "test_configs\\R1-·-Returns-·-Eligible-return-(opened-home-goods).json",
+            "type": "simulation",
+            "id": "test_7501m8hnth8bf5dbvq5j6816k8ea"
+        },
+        {
+            "config": "test_configs\\A5-·-Address-change-·-Credentials-given-up-front-(regression).json",
+            "type": "simulation",
+            "id": "test_3001m8pjkgdbes6rsxr9t1ypf8zz"
+        }
+    ]
+}

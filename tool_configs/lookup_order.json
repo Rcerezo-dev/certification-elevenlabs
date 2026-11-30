@@ -1,0 +1,81 @@
+{
+    "api_schema": {
+        "auth_connection": null,
+        "auth_resolved_params": [],
+        "content_type": "application/json",
+        "kind": "webhook",
+        "method": "POST",
+        "mtls_auth_connection": null,
+        "mtls_on_token_request": false,
+        "path_params_schema": {},
+        "query_params_schema": null,
+        "request_body_schema": {
+            "description": "The confirmed order ID to look up.",
+            "dynamic_variable": "",
+            "is_omitted": false,
+            "properties": {
+                "order_id": {
+                    "allowed_values": null,
+                    "allowed_values_dynamic_variable": "",
+                    "constant_value": "",
+                    "description": "The order ID the caller confirmed, digits only with no spaces or dashes, for example 12345.",
+                    "dynamic_variable": "",
+                    "enum": null,
+                    "is_omitted": false,
+                    "is_system_provided": false,
+                    "type": "string"
+                }
+            },
+            "required": [
+                "order_id"
+            ],
+            "type": "object"
+        },
+        "request_headers": {},
+        "response_body_schema": null,
+        "response_filter": {
+            "content_type": "application/json",
+            "filters": [
+                "order_id",
+                "status",
+                "items",
+                "expected_delivery_date"
+            ],
+            "mode": "allow"
+        },
+        "url": "https://certification-elevenlabs.vercel.app/api/lookup_order"
+    },
+    "assignments": [
+        {
+            "dynamic_variable": "order_status",
+            "preserve_native_type": true,
+            "sanitize": false,
+            "source": "response",
+            "value_path": "status"
+        },
+        {
+            "dynamic_variable": "current_order_id",
+            "preserve_native_type": true,
+            "sanitize": false,
+            "source": "response",
+            "value_path": "order_id"
+        }
+    ],
+    "description": "Looks up a NovaMart order by its order ID and returns its status, items, and expected delivery date. Call it only after the caller has given an order ID, you have read it back, and the caller has confirmed it. If status is \"not_found\", tell the caller the order could not be found and ask them to check the ID. The shipping address is never returned; if the caller asks about it, explain that address details need identity verification.",
+    "disable_interruptions": false,
+    "dynamic_variables": {
+        "dynamic_variable_placeholders": {}
+    },
+    "execution_mode": "immediate",
+    "follow_redirects": false,
+    "follow_redirects_allowed_domains": [],
+    "force_pre_tool_speech": false,
+    "interruption_mode": "allow",
+    "name": "lookup_order",
+    "pre_tool_speech": "auto",
+    "response_timeout_secs": 20,
+    "tool_call_sound": null,
+    "tool_call_sound_behavior": "auto",
+    "tool_error_handling_mode": "auto",
+    "type": "webhook"
+}

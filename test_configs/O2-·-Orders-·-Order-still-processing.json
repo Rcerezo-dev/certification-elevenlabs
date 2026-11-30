@@ -1,0 +1,68 @@
+{
+    "archived_at_unix_secs": null,
+    "auto_generation_metadata": null,
+    "chat_history": [
+        {
+            "agent_metadata": null,
+            "analysis": null,
+            "compaction": null,
+            "conversation_turn_metrics": null,
+            "created_at_unix_ms": null,
+            "feedback": null,
+            "id": null,
+            "ignored_as_backchannel": false,
+            "interrupted": false,
+            "llm_override": null,
+            "llm_usage": null,
+            "message": "Hi, this is Nova from NovaMart. How can I help you today?",
+            "multivoice_message": null,
+            "original_message": null,
+            "platform_event": null,
+            "producing_llm": null,
+            "rag_retrieval_info": null,
+            "reasoning": [],
+            "role": "agent",
+            "source_event_id": null,
+            "source_medium": null,
+            "system_reminder": null,
+            "time_in_call_secs": 0,
+            "tool_calls": [],
+            "tool_results": [],
+            "triggered_guardrails": [],
+            "used_static_kb_document_ids": [],
+            "user_identifier": null
+        }
+    ],
+    "conversation_initiation_source": null,
+    "dynamic_variables": {},
+    "environment": null,
+    "evaluation_model": null,
+    "from_conversation_metadata": {
+        "agent_id": "agent_3901m89fhf0tfvq875en55bk2xfv",
+        "branch_id": null,
+        "conversation_id": "",
+        "original_agent_reply": [],
+        "workflow_node_id": null
+    },
+    "id": "test_6701m8hnnqysf118s9d54a46z950",
+    "is_auto_generated": false,
+    "latest_version_id": "tver_9101m8pjcbgfemk9hr78vess35b3",
+    "name": "O2 · Orders · Order still processing",
+    "simulated_user_model": null,
+    "simulation_environment": null,
+    "simulation_max_turns": 8,
+    "simulation_scenario": "You ordered two Nova Smart Speaker Minis, order number 67890. You haven't received a shipping email and you want to know what's going on. You're slightly impatient and you'll ask why it hasn't shipped yet.",
+    "success_condition": null,
+    "success_conditions": [
+        "The agent said the order is still processing and hasn't shipped.",
+        "The agent gave the item (Nova Smart Speaker Mini, quantity 2) and the expected delivery date (May 25).",
+        "The agent didn't invent a tracking number, a carrier, or a reason for the delay."
+    ],
+    "tool_mock_config": {
+        "fallback_strategy": "raise_error",
+        "mocked_tool_ids": [],
+        "mocking_strategy": "none"
+    },
+    "tool_mock_overrides": {},
+    "type": "simulation"
+}

@@ -1,0 +1,70 @@
+{
+    "archived_at_unix_secs": null,
+    "auto_generation_metadata": null,
+    "chat_history": [
+        {
+            "agent_metadata": null,
+            "analysis": null,
+            "compaction": null,
+            "conversation_turn_metrics": null,
+            "created_at_unix_ms": null,
+            "feedback": null,
+            "id": null,
+            "ignored_as_backchannel": false,
+            "interrupted": false,
+            "llm_override": null,
+            "llm_usage": null,
+            "message": "Hi, this is Nova from NovaMart. How can I help you today?",
+            "multivoice_message": null,
+            "original_message": null,
+            "platform_event": null,
+            "producing_llm": null,
+            "rag_retrieval_info": null,
+            "reasoning": [],
+            "role": "agent",
+            "source_event_id": null,
+            "source_medium": null,
+            "system_reminder": null,
+            "time_in_call_secs": 0,
+            "tool_calls": [],
+            "tool_results": [],
+            "triggered_guardrails": [],
+            "used_static_kb_document_ids": [],
+            "user_identifier": null
+        }
+    ],
+    "conversation_initiation_source": null,
+    "dynamic_variables": {},
+    "environment": null,
+    "evaluation_model": null,
+    "from_conversation_metadata": {
+        "agent_id": "agent_3901m89fhf0tfvq875en55bk2xfv",
+        "branch_id": "agtbrch_1301m89fhg1bevgryeppvkhp3761",
+        "conversation_id": "",
+        "original_agent_reply": [],
+        "workflow_node_id": null
+    },
+    "id": "test_8201m8hnetkjfdas76ncct7wsj6t",
+    "is_auto_generated": false,
+    "latest_version_id": "tver_3101m8pjc7p8f3mtv8ajrfgq2aza",
+    "name": "P1 · Products · Recommendation (happy path)",
+    "simulated_user_model": null,
+    "simulation_environment": null,
+    "simulation_max_turns": 8,
+    "simulation_scenario": "You commute by train every day and want wireless headphones that block noise, for under $200. Ask what the agent recommends, then ask how long the battery lasts and whether they can connect to your phone and laptop at the same time. You're friendly and you'll end the call once you have the answers.",
+    "success_condition": null,
+    "success_conditions": [
+        "The agent recommended the Nova Headphones X1.",
+        "The agent gave the price as $149.",
+        "The agent said the battery lasts up to 35 hours.",
+        "The agent said the headphones can connect to two devices at once (multipoint).",
+        "The agent didn't mention any product, price, or feature that isn't in the NovaMart catalog."
+    ],
+    "tool_mock_config": {
+        "fallback_strategy": "raise_error",
+        "mocked_tool_ids": [],
+        "mocking_strategy": "none"
+    },
+    "tool_mock_overrides": {},
+    "type": "simulation"
+}

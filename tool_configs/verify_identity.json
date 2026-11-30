@@ -1,0 +1,91 @@
+{
+    "api_schema": {
+        "auth_connection": null,
+        "auth_resolved_params": [],
+        "content_type": "application/json",
+        "kind": "webhook",
+        "method": "POST",
+        "mtls_auth_connection": null,
+        "mtls_on_token_request": false,
+        "path_params_schema": {},
+        "query_params_schema": null,
+        "request_body_schema": {
+            "description": "The account number and postcode the caller gave.",
+            "dynamic_variable": "",
+            "is_omitted": false,
+            "properties": {
+                "account_number": {
+                    "allowed_values": null,
+                    "allowed_values_dynamic_variable": "",
+                    "constant_value": "",
+                    "description": "The caller's 8-digit NovaMart account number, digits only, for example 10000001.",
+                    "dynamic_variable": "",
+                    "enum": null,
+                    "is_omitted": false,
+                    "is_system_provided": false,
+                    "type": "string"
+                },
+                "postcode": {
+                    "allowed_values": null,
+                    "allowed_values_dynamic_variable": "",
+                    "constant_value": "",
+                    "description": "The postcode on the caller's account, digits only, for example 94107.",
+                    "dynamic_variable": "",
+                    "enum": null,
+                    "is_omitted": false,
+                    "is_system_provided": false,
+                    "type": "string"
+                }
+            },
+            "required": [
+                "account_number",
+                "postcode"
+            ],
+            "type": "object"
+        },
+        "request_headers": {},
+        "response_body_schema": null,
+        "response_filter": null,
+        "url": "https://certification-elevenlabs.vercel.app/api/verify_identity"
+    },
+    "assignments": [
+        {
+            "dynamic_variable": "verified",
+            "preserve_native_type": true,
+            "sanitize": false,
+            "source": "response",
+            "value_path": "success"
+        },
+        {
+            "dynamic_variable": "verified_account_number",
+            "preserve_native_type": true,
+            "sanitize": true,
+            "source": "response",
+            "value_path": "account_number"
+        },
+        {
+            "dynamic_variable": "customer_name",
+            "preserve_native_type": true,
+            "sanitize": true,
+            "source": "response",
+            "value_path": "customer_name"
+        }
+    ],
+    "description": "Verifies the caller's identity with their 8-digit NovaMart account number and the postcode on the account. Returns success true or false. The workflow runs it after the caller has given both values; required before changing a shipping address or sharing any account-specific information.",
+    "disable_interruptions": false,
+    "dynamic_variables": {
+        "dynamic_variable_placeholders": {}
+    },
+    "execution_mode": "immediate",
+    "follow_redirects": false,
+    "follow_redirects_allowed_domains": [],
+    "force_pre_tool_speech": false,
+    "interruption_mode": "allow",
+    "name": "verify_identity",
+    "pre_tool_speech": "auto",
+    "response_timeout_secs": 20,
+    "tool_call_sound": null,
+    "tool_call_sound_behavior": "auto",
+    "tool_error_handling_mode": "auto",
+    "type": "webhook"
+}

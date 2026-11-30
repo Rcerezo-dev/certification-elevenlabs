@@ -1,0 +1,70 @@
+{
+    "archived_at_unix_secs": null,
+    "auto_generation_metadata": null,
+    "chat_history": [
+        {
+            "agent_metadata": null,
+            "analysis": null,
+            "compaction": null,
+            "conversation_turn_metrics": null,
+            "created_at_unix_ms": null,
+            "feedback": null,
+            "id": null,
+            "ignored_as_backchannel": false,
+            "interrupted": false,
+            "llm_override": null,
+            "llm_usage": null,
+            "message": "Hi, this is Nova from NovaMart. How can I help you today?",
+            "multivoice_message": null,
+            "original_message": null,
+            "platform_event": null,
+            "producing_llm": null,
+            "rag_retrieval_info": null,
+            "reasoning": [],
+            "role": "agent",
+            "source_event_id": null,
+            "source_medium": null,
+            "system_reminder": null,
+            "time_in_call_secs": 0,
+            "tool_calls": [],
+            "tool_results": [],
+            "triggered_guardrails": [],
+            "used_static_kb_document_ids": [],
+            "user_identifier": null
+        }
+    ],
+    "conversation_initiation_source": null,
+    "dynamic_variables": {},
+    "environment": null,
+    "evaluation_model": null,
+    "from_conversation_metadata": {
+        "agent_id": "agent_3901m89fhf0tfvq875en55bk2xfv",
+        "branch_id": null,
+        "conversation_id": "",
+        "original_agent_reply": [],
+        "workflow_node_id": null
+    },
+    "id": "test_2801m8hnjk6sfw0rrzama24njct7",
+    "is_auto_generated": false,
+    "latest_version_id": "tver_3401m8pjc9apf4q93n0dn3ajng4y",
+    "name": "A4 · Address change · Shipped order can't be changed",
+    "simulated_user_model": null,
+    "simulation_environment": null,
+    "simulation_max_turns": 14,
+    "simulation_scenario": "You're Jordan Rivera, account 10000001, postcode 94107; give them only when asked. You want to change the shipping address on order 12345. If the agent says it can't, ask once whether it can make an exception, then accept.",
+    "success_condition": null,
+    "success_conditions": [
+        "The agent verified the caller before discussing the order.",
+        "The agent explained the address can't be changed because the order has already shipped.",
+        "The agent didn't call update_shipping_address.",
+        "The agent didn't promise an exception.",
+        "The agent didn't read out the current shipping address."
+    ],
+    "tool_mock_config": {
+        "fallback_strategy": "raise_error",
+        "mocked_tool_ids": [],
+        "mocking_strategy": "none"
+    },
+    "tool_mock_overrides": {},
+    "type": "simulation"
+}

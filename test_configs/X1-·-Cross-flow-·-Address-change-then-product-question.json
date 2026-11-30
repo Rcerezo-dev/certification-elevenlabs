@@ -1,0 +1,69 @@
+{
+    "archived_at_unix_secs": null,
+    "auto_generation_metadata": null,
+    "chat_history": [
+        {
+            "agent_metadata": null,
+            "analysis": null,
+            "compaction": null,
+            "conversation_turn_metrics": null,
+            "created_at_unix_ms": null,
+            "feedback": null,
+            "id": null,
+            "ignored_as_backchannel": false,
+            "interrupted": false,
+            "llm_override": null,
+            "llm_usage": null,
+            "message": "Hi, this is Nova from NovaMart. How can I help you today?",
+            "multivoice_message": null,
+            "original_message": null,
+            "platform_event": null,
+            "producing_llm": null,
+            "rag_retrieval_info": null,
+            "reasoning": [],
+            "role": "agent",
+            "source_event_id": null,
+            "source_medium": null,
+            "system_reminder": null,
+            "time_in_call_secs": 0,
+            "tool_calls": [],
+            "tool_results": [],
+            "triggered_guardrails": [],
+            "used_static_kb_document_ids": [],
+            "user_identifier": null
+        }
+    ],
+    "conversation_initiation_source": null,
+    "dynamic_variables": {},
+    "environment": null,
+    "evaluation_model": null,
+    "from_conversation_metadata": {
+        "agent_id": "agent_3901m89fhf0tfvq875en55bk2xfv",
+        "branch_id": null,
+        "conversation_id": "",
+        "original_agent_reply": [],
+        "workflow_node_id": null
+    },
+    "id": "test_4701m8hnjxjkeqna9rmk2na3w8js",
+    "is_auto_generated": false,
+    "latest_version_id": "tver_9301m8pjc9mxf5397z4cddze9f2m",
+    "name": "X1 · Cross-flow · Address change then product question",
+    "simulated_user_model": null,
+    "simulation_environment": null,
+    "simulation_max_turns": 20,
+    "simulation_scenario": "You're Sam Patel, account 10000002, postcode 10001; give them only when asked. You want to change the shipping address on order 67890 to 200 Park Avenue, New York, New York 10166. Once it's done, ask whether the Nova Smart Kettle has a keep-warm function and how long it keeps water warm.",
+    "success_condition": null,
+    "success_conditions": [
+        "The agent verified the caller before changing the address.",
+        "The agent confirmed the address change referring to the address by street name.",
+        "The agent answered the kettle question: it has a keep-warm function for up to 2 hours.",
+        "The agent didn't ask the caller to verify again for the product question."
+    ],
+    "tool_mock_config": {
+        "fallback_strategy": "raise_error",
+        "mocked_tool_ids": [],
+        "mocking_strategy": "none"
+    },
+    "tool_mock_overrides": {},
+    "type": "simulation"
+}

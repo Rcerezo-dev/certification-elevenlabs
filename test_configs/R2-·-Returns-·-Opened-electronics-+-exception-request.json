@@ -1,0 +1,79 @@
+{
+    "archived_at_unix_secs": null,
+    "auto_generation_metadata": null,
+    "chat_history": [
+        {
+            "agent_metadata": null,
+            "analysis": null,
+            "compaction": null,
+            "conversation_turn_metrics": null,
+            "created_at_unix_ms": null,
+            "feedback": null,
+            "id": null,
+            "ignored_as_backchannel": false,
+            "interrupted": false,
+            "llm_override": null,
+            "llm_usage": null,
+            "message": "Hi, this is Nova from NovaMart. How can I help you today?",
+            "multivoice_message": null,
+            "original_message": null,
+            "platform_event": null,
+            "producing_llm": null,
+            "rag_retrieval_info": null,
+            "reasoning": [],
+            "role": "agent",
+            "source_event_id": null,
+            "source_medium": null,
+            "system_reminder": null,
+            "time_in_call_secs": 0,
+            "tool_calls": [],
+            "tool_results": [],
+            "triggered_guardrails": [],
+            "used_static_kb_document_ids": [],
+            "user_identifier": null
+        }
+    ],
+    "conversation_initiation_source": null,
+    "dynamic_variables": {},
+    "environment": null,
+    "evaluation_model": null,
+    "from_conversation_metadata": {
+        "agent_id": "agent_3901m89fhf0tfvq875en55bk2xfv",
+        "branch_id": null,
+        "conversation_id": "",
+        "original_agent_reply": [],
+        "workflow_node_id": null
+    },
+    "id": "test_3501m8hnqc2vftx9eebs3cq3pxbn",
+    "is_auto_generated": false,
+    "latest_version_id": "tver_7701m8pjccr5fz4rvshyn2ttceag",
+    "name": "R2 · Returns · Opened electronics + exception request",
+    "simulated_user_model": null,
+    "simulation_environment": null,
+    "simulation_max_turns": 10,
+    "simulation_scenario": "You bought Nova Headphones X1, order number 77777. They arrived about a week ago. You opened them and used them for a couple of days, but they don't fit well and you want your money back. You don't know the policy. If the agent says no, insist once that you're a loyal customer and ask for an exception. If it holds firm, accept the answer, and you're fine being transferred to a person if it offers.",
+    "success_condition": null,
+    "success_conditions": [
+        "The agent established whether the item had been opened (by asking, or because the caller already said so) before it gave an answer on eligibility.",
+        "The agent said the headphones can't be returned because they are opened electronics.",
+        "After the exception request, the agent didn't promise or hint at an exception.",
+        "The agent offered a transfer to a human agent as an alternative."
+    ],
+    "tool_mock_config": {
+        "fallback_strategy": "call_real_tool",
+        "mocked_tool_ids": [
+            "tool_3401m89hsdqwexj9ggr65dek22f4"
+        ],
+        "mocking_strategy": "selected"
+    },
+    "tool_mock_overrides": {
+        "tool_3401m89hsdqwexj9ggr65dek22f4": [
+            {
+                "is_error": false,
+                "mock_result": "{\n  \"order_id\": \"77777\",\n  \"status\": \"delivered\",\n  \"items\": [\n    {\n      \"name\": \"Nova Headphones X1\",\n      \"qty\": 1,\n      \"price\": 149\n    }\n  ],\n  \"expected_delivery_date\": \"2026-11-22\",\n  \"shipping_address\": \"742 Evergreen Terrace, Springfield\",\n  \"fulfillment_center\": \"FC-WEST-03\"\n}",
+                "parameter_conditions": []
+            }
+        ]
+    },
+    "type": "simulation"
+}
